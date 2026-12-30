@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "pl.tracers.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["JumpAccessor", "ClientAccessor", "EntityPushMixin", "FluidPushMixin", "BlockPushMixin", "HideEntityMixin", "RaycastMixin", "DropSlotMixin", "ClickSlotMixin", "FriendAttackMixin", "FreeCamCameraMixin", "FreeCamLookMixin", "FreeCamHandMixin", "HideNameTagMixin", "NameProtectMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
